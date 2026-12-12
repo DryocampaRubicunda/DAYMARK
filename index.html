@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="mn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#100e1c">
+  <meta name="description" content="Ирээдүйн өөртөө захиа бич. Хадгалж, нээх өдрөө сонгоод, цаг нь ирэхэд өнөөдрийн үгстэйгээ уулзаарай." id="pageDescription">
+  <title id="pageTitle">Daymark — Ирээдүйн өөртөө бичих захиа</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- Inter and Manrope are used for Mongolian Cyrillic; both are selected for Ө ө and Ү ү support. -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">Үндсэн хэсэг рүү очих</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#home" aria-label="Daymark нүүр хуудас" data-i18n-aria="brandHome">
+        <span class="brand-mark" aria-hidden="true"><span></span></span>
+        <span>daymark<span class="brand-period">.</span></span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Үндсэн цэс" data-i18n-aria="mainNavLabel">
+        <a href="#how-it-works" data-i18n="navHow">Хэрхэн ажилладаг вэ?</a>
+        <a href="#inspiration" data-i18n="navVideos">Видеонууд</a>
+        <a href="#write" data-i18n="navCreate">Капсул үүсгэх</a>
+        <a href="#vault" data-i18n="navVault">Миний капсулууд</a>
+        <button class="nav-accessibility" id="navAccessibilityButton" type="button" data-i18n="navAccessibility">Хүртээмжийн тохиргоо</button>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-button theme-toggle" id="themeToggle" type="button" aria-label="Гэрэлтэй горимд шилжих" data-i18n-aria="themeToLight" title="Гэрэлтэй горим">
+          <span id="themeIcon" aria-hidden="true">☼</span>
+        </button>
+        <button class="icon-button accessibility-trigger" id="accessibilityButton" type="button" aria-haspopup="dialog" aria-controls="accessibilityDialog" aria-label="Хүртээмжийн тохиргоо нээх" data-i18n-aria="accessibilityOpen">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="5" r="2"/><path d="M4 9h16M12 7v13m-5-7 5 2 5-2m-8 7 3-5 3 5"/></svg>
+        </button>
+        <button class="button button-outline header-login" id="openLoginButton" type="button" data-i18n="signIn">Нэвтрэх</button>
+        <button class="button button-primary header-register" id="openRegisterButton" type="button"><span data-i18n="getStarted">Эхлэх</span> <span aria-hidden="true">↗</span></button>
+        <button class="icon-button menu-toggle" id="menuToggle" type="button" aria-label="Цэс нээх" data-i18n-aria="menuOpen" aria-controls="mainNav" aria-expanded="false">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+        <div class="language-switch" role="group" aria-label="Хэл сонгох" data-i18n-aria="languageLabel">
+          <button type="button" class="language-button active" id="languageMn" aria-pressed="true" lang="mn">MN</button>
+          <button type="button" class="language-button" id="languageEn" aria-pressed="false" lang="en">EN</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero section-shell" id="home" aria-labelledby="heroTitle">
+      <div class="hero-stars" aria-hidden="true"></div>
+      <div class="space-planet planet-ring" aria-hidden="true"><span></span></div>
+      <div class="space-planet planet-moon" aria-hidden="true"><span></span></div>
+      <span class="space-spark spark-a" aria-hidden="true">✦</span>
+      <span class="space-spark spark-b" aria-hidden="true">✧</span>
+      <span class="space-spark spark-c" aria-hidden="true">✦</span>
+      <span class="space-spark spark-d" aria-hidden="true">✧</span>
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> <span data-i18n="heroKicker">ӨНӨӨДРӨӨС ИРЭЭДҮЙ РҮҮ</span></p>
+        <h1 id="heroTitle" data-i18n-html="heroTitle">ИРЭЭДҮЙН ӨӨРТӨӨ<br><em>ЗАХИА ҮЛДЭЭ</em></h1>
+        <p class="hero-description" data-i18n="heroDescription">Өнөөдрийн бодол, мөрөөдөл, дурсамжаа хадгалаад ирээдүйд өөртөө илгээгээрэй.</p>
+        <div class="hero-actions">
+          <a class="button button-primary button-large" href="#write"><span data-i18n="heroWrite">ЦАГИЙН КАПСУЛ ҮҮСГЭХ</span> <span aria-hidden="true">↗</span></a>
+          <a class="text-link" href="#how-it-works"><span data-i18n="heroLearn">Хэрхэн ажилладгийг харах</span> <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="hero-note"><span class="hero-note-star" aria-hidden="true">✦</span><span data-i18n="heroNote">Өнөөдрийн чи — ирээдүйн чамд.</span></div>
+      </div>
+      <div class="hero-wave hero-wave-back" aria-hidden="true"></div>
+      <div class="hero-wave hero-wave-front" aria-hidden="true"></div>
+    </section>
+
+    <section class="trust-strip" aria-label="Daymark онцлогууд" data-i18n-aria="featuresLabel">
+      <div class="trust-item"><span class="trust-icon" aria-hidden="true">◎</span><span data-i18n="trustOne">Ирээдүйн танд зориулав</span></div>
+      <span class="trust-divider" aria-hidden="true"></span>
+      <div class="trust-item"><span class="trust-icon" aria-hidden="true">⌁</span><span data-i18n="trustTwo">Таны үг, таны хугацаа</span></div>
+      <span class="trust-divider" aria-hidden="true"></span>
+      <div class="trust-item"><span class="trust-icon" aria-hidden="true">✳</span><span data-i18n="trustThree">Хурдан ертөнц дэх бяцхан завсарлага</span></div>
+    </section>
+
+    <section class="how-section section-shell" id="how-it-works" aria-labelledby="howTitle">
+      <div class="section-heading">
+        <p class="eyebrow" data-i18n="howKicker">Энгийн байхаар бүтээв</p>
+        <h2 id="howTitle" data-i18n="howTitle">Гурван алхам. Таны бяцхан цаг хугацааны машин.</h2>
+        <p data-i18n="howIntro">Төгс зүйл бичих гэж хичээх хэрэггүй. Ирээдүйд үлдээх жижигхэн зүйл байхад л болно.</p>
+      </div>
+      <div class="steps-grid">
+        <article class="step-card">
+          <div class="step-number">01 <span aria-hidden="true">✎</span></div>
+          <h3 data-i18n="stepOneTitle">Чухал зүйлээ бич</h3>
+          <p data-i18n="stepOneText">Өнөөдөр танд ямар санагдаж байгааг, юу мөрөөдөж байгаагаа эсвэл юуг мартахгүй байхыг хүсэж байгаагаа ирээдүйн өөртөө хэлээрэй.</p>
+        </article>
+        <article class="step-card step-card-featured">
+          <div class="step-number">02 <span aria-hidden="true">◷</span></div>
+          <h3 data-i18n="stepTwoTitle">Өдрөө сонго</h3>
+          <p data-i18n="stepTwoText">Ирээдүйн нэг өдрийг сонгоорой. Таны капсул сонгосон өдөр хүртэл битүүмжилсэн хэвээр байна.</p>
+        </article>
+        <article class="step-card">
+          <div class="step-number">03 <span aria-hidden="true">✧</span></div>
+          <h3 data-i18n="stepThreeTitle">Өөртэйгөө дахин уулз</h3>
+          <p data-i18n="stepThreeText">Тэр өдөр ирэхэд буцаж ирээд, яг энэ мөчид амьдарч байсан өөрийнхөө үлдээсэн захиаг уншаарай.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="videos-section section-shell" id="inspiration" aria-labelledby="videosTitle">
+      <div class="section-heading">
+        <p class="eyebrow" data-i18n="videosKicker">ИРЭЭДҮЙН ӨӨРТЭЙГӨӨ УУЛЗАХ НЬ</p>
+        <h2 id="videosTitle" data-i18n="videosTitle">Цагийн капсулын тухай үзэж, санаа аваарай.</h2>
+        <p data-i18n="videosIntro">Ирээдүйд захиа үлдээх санаа, бодит цагийн капсулын түүхүүдээс сонирхоорой.</p>
+      </div>
+      <div class="video-grid">
+        <article class="video-card">
+          <div class="video-frame"><iframe src="https://www.youtube.com/embed/r95ckB5ItTo" title="5 жилийн дараа өөртөө үлдээсэн захиагаа нээлээ" data-i18n-title="videoOneTitle" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
+          <div class="video-copy"><span class="video-category" data-i18n="videoOneCategory">ИРЭЭДҮЙН ӨӨРТӨӨ ЗАХИА БИЧИХ НЬ</span><h3 data-i18n="videoOneTitle">5 жилийн дараа өөртөө үлдээсэн захиагаа нээлээ</h3><p data-i18n="videoOneText">2020 онд ирээдүйдээ үлдээсэн бичлэгээ таван жилийн дараа эргэн үзсэн нь.</p><a href="https://www.youtube.com/watch?v=r95ckB5ItTo" target="_blank" rel="noopener noreferrer" class="video-link" data-i18n="watchVideo">YouTube дээр үзэх ↗</a></div>
+        </article>
+        <article class="video-card">
+          <div class="video-frame"><iframe src="https://www.youtube.com/embed/CAtYQBvbOBE" title="Энэ цагийн капсулын бичлэгийг бүтээхэд 50 жил зарцуулжээ" data-i18n-title="videoTwoTitle" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
+          <div class="video-copy"><span class="video-category" data-i18n="videoTwoCategory">ЦАГ ХУГАЦААНЫ ТҮҮХ</span><h3 data-i18n="videoTwoTitle">Энэ цагийн капсулын бичлэгийг бүтээхэд 50 жил зарцуулжээ</h3><p data-i18n="videoTwoText">Цагийн капсулын тухай тайлбар болон олон жилийн дараа нээсэн дурсамжууд.</p><a href="https://www.youtube.com/watch?v=CAtYQBvbOBE" target="_blank" rel="noopener noreferrer" class="video-link" data-i18n="watchVideo">YouTube дээр үзэх ↗</a></div>
+        </article>
+        <article class="video-card">
+          <div class="video-frame"><iframe src="https://www.youtube.com/embed/tiApTtRb_ks" title="Ирээдүйн өөртөө бичсэн захиа" data-i18n-title="videoThreeTitle" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
+          <div class="video-copy"><span class="video-category" data-i18n="videoThreeCategory">ИРЭЭДҮЙН ӨӨРТӨӨ ЗАХИА</span><h3 data-i18n="videoThreeTitle">Ирээдүйн өөртөө бичсэн захиа</h3><p data-i18n="videoThreeText">Багадаа өөртөө бичсэн захиагаа өсөж том болоод дахин уншсан богино хэмжээний кино.</p><a href="https://www.youtube.com/watch?v=tiApTtRb_ks" target="_blank" rel="noopener noreferrer" class="video-link" data-i18n="watchVideo">YouTube дээр үзэх ↗</a></div>
+        </article>
+      </div>
+      <p class="video-note" data-i18n="videoNote">Видеонууд YouTube-ээс ачаалагдана. Зарим бичлэгт англи хадмал хэрэг болж магадгүй.</p>
+    </section>
+
+    <section class="write-section section-shell" id="write" aria-labelledby="writeTitle">
+      <div class="write-intro">
+        <p class="eyebrow" data-i18n="writeKicker">Нэг бодлоос эхэлье</p>
+        <h2 id="writeTitle" data-i18n="writeTitle">Ирээдүйн өөртөө юу хэлж үлдээмээр байна вэ?</h2>
+        <p data-i18n="writeIntro">Захиа, зорилго, таамаглал эсвэл та чадах бүхнээ хийж байгааг сануулах үг ч байж болно.</p>
+        <div class="prompt-card">
+          <span class="prompt-mark" aria-hidden="true">“</span>
+          <p id="writingPrompt" data-i18n="prompt0">Амьдралд тань хэзээ ч өөрчлөгдөхгүй байгаасай гэж хүсдэг зүйл юу вэ?</p>
+          <button class="prompt-button" id="newPromptButton" type="button"><span data-i18n="newPrompt">Өөр асуулт санал болгох</span> <span aria-hidden="true">↻</span></button>
+        </div>
+        <p class="privacy-note"><span aria-hidden="true">♧</span> <span data-i18n="privacyNote">Туршилтын хувилбар: капсулууд зөвхөн энэ хөтөчид хадгалагдана. Төхөөрөмжүүдийн хооронд синк хийхийн тулд өгөгдлийн сантай холбоно уу.</span></p>
+      </div>
+
+      <div class="composer-card">
+        <div class="composer-top">
+          <div><span class="composer-kicker" data-i18n="composerKicker">ТАНЫ ЦАГИЙН КАПСУЛ</span><h3 data-i18n="composerTitle">Ирээдүйд илгээх захиа</h3></div>
+          <span class="composer-icon" aria-hidden="true">✳</span>
+        </div>
+        <form id="capsuleForm">
+          <div class="field-group">
+            <label for="capsuleTitle" data-i18n="capsuleTitleLabel">Капсулдаа нэр өгнө үү</label>
+            <input id="capsuleTitle" name="title" type="text" maxlength="60" placeholder="Надад үлдээх бяцхан сануулга…" data-i18n-placeholder="capsuleTitlePlaceholder" required>
+          </div>
+          <div class="field-group">
+            <div class="label-row"><label for="capsuleMessage" data-i18n="messageLabel">Таны захиа</label><span class="field-hint" data-i18n="characterLimit">2,000 хүртэл тэмдэгт</span></div>
+            <textarea id="capsuleMessage" name="message" rows="6" maxlength="2000" placeholder="Ирээдүйн би минь, өнөөдөр чамд нэг зүйлийг сануулмаар байна…" data-i18n-placeholder="messagePlaceholder" required></textarea>
+            <div class="character-row"><span data-i18n="writingTip">Өөртэйгөө ярьж байгаа мэт бичээрэй.</span><output id="characterCount" for="capsuleMessage">0 / 2000</output></div>
+          </div>
+          <div class="form-two-col">
+            <div class="field-group">
+              <label for="unlockDate" data-i18n="unlockLabel">Энэ капсулыг нээх өдөр</label>
+              <input id="unlockDate" name="unlockDate" type="date" required>
+            </div>
+            <div class="field-group">
+              <label for="capsuleMood" data-i18n="moodLabel">Дурсах мэдрэмж</label>
+              <select id="capsuleMood" name="mood">
+                <option value="Hopeful" data-i18n="moodHopeful">✧ Найдвар дүүрэн</option>
+                <option value="Curious" data-i18n="moodCurious">◌ Сониуч</option>
+                <option value="Grateful" data-i18n="moodGrateful">♡ Талархсан</option>
+                <option value="Brave" data-i18n="moodBrave">✦ Зоригтой</option>
+                <option value="Unsure" data-i18n="moodUnsure">☾ Эргэлзэж байгаа ч хичээж буй</option>
+                <option value="Just today" data-i18n="moodToday">◎ Зүгээр л өнөөдөр</option>
+              </select>
+            </div>
+          </div>
+          <div class="composer-actions">
+            <button class="button button-primary button-full" type="submit"><span data-i18n="sealCapsule">Капсулаа битүүмжлэх</span> <span aria-hidden="true">↗</span></button>
+            <button class="button button-quiet" id="clearFormButton" type="button" data-i18n="clearForm">Маягтыг цэвэрлэх</button>
+          </div>
+          <p class="form-footnote"><span aria-hidden="true">⌑</span> <span data-i18n="lockedFootnote">Капсул сонгосон өдөр хүртэл түгжээтэй байна.</span></p>
+        </form>
+      </div>
+    </section>
+
+    <section class="vault-section section-shell" id="vault" aria-labelledby="vaultTitle">
+      <div class="vault-heading">
+        <div><p class="eyebrow" data-i18n="vaultKicker">Таны цаг хугацааны жижиг цуглуулга</p><h2 id="vaultTitle" data-i18n="vaultTitle">Хадгалж үлдээсэн дурсамжууд.</h2></div>
+        <span class="vault-count" id="capsuleCount">0 capsules</span>
+      </div>
+      <div class="vault-toolbar">
+        <div class="filter-group" role="group" aria-label="Капсул шүүх" data-i18n-aria="filterLabel">
+          <button class="filter-button active" type="button" data-filter="all" aria-pressed="true" data-i18n="filterAll">Бүгд</button>
+          <button class="filter-button" type="button" data-filter="waiting" aria-pressed="false" data-i18n="filterWaiting">Хүлээгдэж буй</button>
+          <button class="filter-button" type="button" data-filter="ready" aria-pressed="false" data-i18n="filterReady">Нээхэд бэлэн</button>
+        </div>
+        <span class="vault-local-note"><span data-i18n="storedLocal">Энэ төхөөрөмжид хадгалсан</span> <span aria-hidden="true">⌂</span></span>
+      </div>
+      <div class="capsule-grid" id="capsuleGrid" aria-live="polite">
+        <div class="empty-state" id="emptyState">
+          <span class="empty-icon" aria-hidden="true">✉</span>
+          <h3 data-i18n="emptyTitle">Таны анхны капсул бичигдэхийг хүлээж байна.</h3>
+          <p data-i18n="emptyText">Ирээдүйд хэн болох өөртөө бяцхан захиа үлдээгээрэй.</p>
+          <a class="text-link" href="#write"><span data-i18n="emptyLink">Анхны капсулаа үүсгэх</span> <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="closing-section section-shell" aria-labelledby="closingTitle">
+      <div class="closing-inner">
+        <span class="closing-spark" aria-hidden="true">✳</span>
+        <p class="eyebrow" data-i18n="closingKicker">Хадгалж үлдээх үнэ цэнтэй бодол</p>
+        <h2 id="closingTitle" data-i18n="closingTitle">Хэзээ нэгэн өдөр өнөөдөр дурсамж болно.</h2>
+        <p data-i18n="closingText">Ирээдүйн өөртөө олж унших дулаахан үг үлдээгээрэй.</p>
+        <a class="button button-light button-large" href="#write"><span data-i18n="closingButton">Бяцхан захиа бичих</span> <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="#home" aria-label="Daymark нүүр хуудас" data-i18n-aria="brandHome"><span class="brand-mark" aria-hidden="true"><span></span></span><span>daymark<span class="brand-period">.</span></span></a>
+    <p data-i18n="footerTagline">Ирээдүйн танд зориулан бүтээв.</p>
+    <a href="#home" class="back-top" data-i18n="backTop">Дээш буцах ↑</a>
+    <span class="copyright">© <span id="currentYear"></span> Daymark</span>
+  </footer>
+
+  <dialog class="site-dialog" id="authDialog" aria-labelledby="authTitle">
+    <div class="dialog-panel auth-panel">
+      <button class="dialog-close" type="button" data-close-dialog="authDialog" aria-label="Нэвтрэх цонхыг хаах" data-i18n-aria="closeAuth">×</button>
+      <div class="dialog-brand"><span class="brand-mark" aria-hidden="true"><span></span></span><span>daymark<span class="brand-period">.</span></span></div>
+      <p class="eyebrow" data-i18n="authKicker">Таны цаг хугацааны бяцхан булан</p>
+      <h2 id="authTitle">Тавтай морил.</h2>
+      <p class="dialog-description" id="authDescription">Үргэлжлүүлэхийн тулд нэвтэрнэ үү.</p>
+      <div class="auth-tabs" role="tablist" aria-label="Бүртгэлийн сонголтууд" data-i18n-aria="accountOptions">
+        <button class="auth-tab active" id="loginTab" type="button" role="tab" aria-selected="true" aria-controls="loginPanel" data-i18n="signIn">Нэвтрэх</button>
+        <button class="auth-tab" id="registerTab" type="button" role="tab" aria-selected="false" aria-controls="registerPanel" data-i18n="createAccount">Бүртгүүлэх</button>
+      </div>
+      <section id="loginPanel" role="tabpanel" aria-labelledby="loginTab">
+        <form id="loginForm" class="auth-form">
+          <div class="field-group"><label for="loginEmail" data-i18n="emailLabel">И-мэйл хаяг</label><input id="loginEmail" type="email" autocomplete="email" placeholder="you@example.com" required></div>
+          <div class="field-group"><label for="loginPassword" data-i18n="passwordLabel">Нууц үг</label><div class="password-wrap"><input id="loginPassword" type="password" autocomplete="current-password" placeholder="Нууц үгээ оруулна уу" data-i18n-placeholder="passwordPlaceholder" minlength="8" required><button class="password-toggle" type="button" data-toggle-password="loginPassword" aria-label="Нууц үг харуулах" data-i18n-aria="showPassword">Харуулах</button></div></div>
+          <button class="button button-primary button-full" type="submit"><span data-i18n="signIn">Нэвтрэх</span> <span aria-hidden="true">↗</span></button>
+          <button class="forgot-link" id="forgotPasswordButton" type="button" data-i18n="forgotPassword">Нууц үгээ мартсан уу?</button>
+        </form>
+      </section>
+      <section id="registerPanel" role="tabpanel" aria-labelledby="registerTab" hidden>
+        <form id="registerForm" class="auth-form">
+          <div class="field-group"><label for="registerName" data-i18n="nameLabel">Таны нэр</label><input id="registerName" type="text" autocomplete="name" placeholder="Таныг хэрхэн дуудах вэ?" data-i18n-placeholder="namePlaceholder" required></div>
+          <div class="field-group"><label for="registerEmail" data-i18n="emailLabel">И-мэйл хаяг</label><input id="registerEmail" type="email" autocomplete="email" placeholder="you@example.com" required></div>
+          <div class="field-group"><label for="registerPassword" data-i18n="createPassword">Нууц үг үүсгэх</label><div class="password-wrap"><input id="registerPassword" type="password" autocomplete="new-password" minlength="8" placeholder="Дор хаяж 8 тэмдэгт" data-i18n-placeholder="passwordMinPlaceholder" required><button class="password-toggle" type="button" data-toggle-password="registerPassword" aria-label="Нууц үг харуулах" data-i18n-aria="showPassword">Харуулах</button></div></div>
+          <div class="field-group"><label for="registerConfirm" data-i18n="confirmPassword">Нууц үг давтах</label><input id="registerConfirm" type="password" autocomplete="new-password" minlength="8" placeholder="Нууц үгээ дахин оруулна уу" data-i18n-placeholder="confirmPasswordPlaceholder" required></div>
+          <button class="button button-primary button-full" type="submit"><span data-i18n="createMyAccount">Бүртгэл үүсгэх</span> <span aria-hidden="true">↗</span></button>
+        </form>
+      </section>
+      <p class="demo-disclaimer"><span aria-hidden="true">ⓘ</span> <span data-i18n="authDisclaimer">Зөвхөн туршилтын хувилбар: бүртгэлийн хэсэг одоогоор загвар төдий. Нууц үг хадгалахгүй, илгээхгүй. Нийтлэхээс өмнө жинхэнэ нэвтрэлтийн систем холбоно уу.</span></p>
+    </div>
+  </dialog>
+
+  <dialog class="site-dialog" id="accessibilityDialog" aria-labelledby="accessTitle">
+    <div class="dialog-panel settings-panel">
+      <button class="dialog-close" type="button" data-close-dialog="accessibilityDialog" aria-label="Хүртээмжийн тохиргоо хаах" data-i18n-aria="closeAccessibility">×</button>
+      <p class="eyebrow" data-i18n="accessKicker">Өөртөө тохируулан ашиглаарай</p>
+      <h2 id="accessTitle" data-i18n="accessTitle">Хүртээмжийн тохиргоо</h2>
+      <p class="dialog-description" data-i18n="accessDescription">Daymark-ийг ашиглахад илүү хялбар болгох тохиргоогоо сонгоно уу.</p>
+      <div class="setting-row setting-range">
+        <div><label for="textScale" data-i18n="textSize">Үсгийн хэмжээ</label><p data-i18n="textSizeHelp">Бичвэрийг уншихад илүү хялбар болгоно.</p></div>
+        <div class="range-control"><output id="textScaleValue" for="textScale">100%</output><input id="textScale" type="range" min="100" max="200" step="10" value="100"></div>
+      </div>
+      <label class="setting-row" for="highContrast"><span><strong data-i18n="highContrast">Өндөр контраст</strong><small data-i18n="highContrastHelp">Бичвэр болон дэвсгэрийн ялгааг нэмэгдүүлнэ.</small></span><input id="highContrast" type="checkbox" class="switch-input"></label>
+      <label class="setting-row" for="reduceMotion"><span><strong data-i18n="reduceMotion">Хөдөлгөөн багасгах</strong><small data-i18n="reduceMotionHelp">Чимэглэлийн хөдөлгөөн болон шилжилтийг унтраана.</small></span><input id="reduceMotion" type="checkbox" class="switch-input"></label>
+      <label class="setting-row" for="soundCues"><span><strong data-i18n="soundCues">Дууны дохио</strong><small data-i18n="soundCuesHelp">Үндсэн үйлдлийн дараа богино, намуухан аялгуу тоглуулна. Анхдагчаар унтраалттай.</small></span><input id="soundCues" type="checkbox" class="switch-input"></label>
+      <p class="settings-note" data-i18n="settingsNote">Чухал үйлдэл бүр харагдах бичгэн мэдээлэлтэй. Сайтыг ашиглахад дуу шаардлагагүй.</p>
+      <button class="button button-primary button-full" id="doneSettingsButton" type="button" data-i18n="done">Болсон</button>
+    </div>
+  </dialog>
+
+  <dialog class="site-dialog" id="capsuleDialog" aria-labelledby="capsuleDialogTitle">
+    <div class="dialog-panel capsule-detail-panel">
+      <button class="dialog-close" type="button" data-close-dialog="capsuleDialog" aria-label="Капсул хаах" data-i18n-aria="closeCapsule">×</button>
+      <div id="capsuleDetailContent"></div>
+    </div>
+  </dialog>
+
+  <div class="toast-region" id="toastRegion" role="status" aria-live="polite" aria-atomic="true"></div>
+</body>
+</html>
